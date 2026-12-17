@@ -1,0 +1,1 @@
+import{aK as t}from"./index-B8Y7IUa0.js";import{a as o}from"./MinervasResultsMap-D-ShwOud.js";const c=e=>o(t(a=>{const s=a.layouts[e];return{staticMapItems:s?.staticMapItems,shapes:s?.shapes,vehicles:s?.vehicles,focusedItems:s?.focusedItems,command:s?.command,showMap:s?.showMap??!0,sidePanelWidth:s?.sidePanelWidth??"full"}}));export{c as u};
